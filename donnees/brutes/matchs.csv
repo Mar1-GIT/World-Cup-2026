@@ -1,0 +1,105 @@
+date,phase,groupe,equipe_domicile,equipe_exterieure,buts_domicile,buts_exterieur,vainqueur,statut,duree,penalties
+11/06/2026 - 19:00,POULES,A,Mexico,South Africa,2,0,Mexico,TERMINE,REGULAR,{}
+12/06/2026 - 02:00,POULES,A,South Korea,Czechia,2,1,South Korea,TERMINE,REGULAR,{}
+12/06/2026 - 19:00,POULES,B,Canada,Bosnia,1,1,Nul,TERMINE,REGULAR,{}
+13/06/2026 - 01:00,POULES,D,United States,Paraguay,4,1,United States,TERMINE,REGULAR,{}
+13/06/2026 - 19:00,POULES,B,Qatar,Switzerland,1,1,Nul,TERMINE,REGULAR,{}
+13/06/2026 - 22:00,POULES,C,Brazil,Morocco,1,1,Nul,TERMINE,REGULAR,{}
+14/06/2026 - 01:00,POULES,C,Haiti,Scotland,0,1,Scotland,TERMINE,REGULAR,{}
+14/06/2026 - 04:00,POULES,D,Australia,Turkey,2,0,Australia,TERMINE,REGULAR,{}
+14/06/2026 - 17:00,POULES,E,Germany,Curaçao,7,1,Germany,TERMINE,REGULAR,{}
+14/06/2026 - 20:00,POULES,F,Netherlands,Japan,2,2,Nul,TERMINE,REGULAR,{}
+14/06/2026 - 23:00,POULES,E,Ivory Coast,Ecuador,1,0,Ivory Coast,TERMINE,REGULAR,{}
+15/06/2026 - 02:00,POULES,F,Sweden,Tunisia,5,1,Sweden,TERMINE,REGULAR,{}
+15/06/2026 - 16:00,POULES,H,Spain,Cape Verde,0,0,Nul,TERMINE,REGULAR,{}
+15/06/2026 - 19:00,POULES,G,Belgium,Egypt,1,1,Nul,TERMINE,REGULAR,{}
+15/06/2026 - 22:00,POULES,H,Saudi Arabia,Uruguay,1,1,Nul,TERMINE,REGULAR,{}
+16/06/2026 - 01:00,POULES,G,Iran,New Zealand,2,2,Nul,TERMINE,REGULAR,{}
+16/06/2026 - 19:00,POULES,I,France,Senegal,3,1,France,TERMINE,REGULAR,{}
+16/06/2026 - 22:00,POULES,I,Iraq,Norway,1,4,Norway,TERMINE,REGULAR,{}
+17/06/2026 - 01:00,POULES,J,Argentina,Algeria,3,0,Argentina,TERMINE,REGULAR,{}
+17/06/2026 - 04:00,POULES,J,Austria,Jordan,3,1,Austria,TERMINE,REGULAR,{}
+17/06/2026 - 17:00,POULES,K,Portugal,Congo DR,1,1,Nul,TERMINE,REGULAR,{}
+17/06/2026 - 20:00,POULES,L,England,Croatia,4,2,England,TERMINE,REGULAR,{}
+17/06/2026 - 23:00,POULES,L,Ghana,Panama,1,0,Ghana,TERMINE,REGULAR,{}
+18/06/2026 - 02:00,POULES,K,Uzbekistan,Colombia,1,3,Colombia,TERMINE,REGULAR,{}
+18/06/2026 - 16:00,POULES,A,Czechia,South Africa,1,1,Nul,TERMINE,REGULAR,{}
+18/06/2026 - 19:00,POULES,B,Switzerland,Bosnia,4,1,Switzerland,TERMINE,REGULAR,{}
+18/06/2026 - 22:00,POULES,B,Canada,Qatar,6,0,Canada,TERMINE,REGULAR,{}
+19/06/2026 - 01:00,POULES,A,Mexico,South Korea,1,0,Mexico,TERMINE,REGULAR,{}
+19/06/2026 - 19:00,POULES,D,United States,Australia,2,0,United States,TERMINE,REGULAR,{}
+19/06/2026 - 22:00,POULES,C,Scotland,Morocco,0,1,Morocco,TERMINE,REGULAR,{}
+20/06/2026 - 00:30,POULES,C,Brazil,Haiti,3,0,Brazil,TERMINE,REGULAR,{}
+20/06/2026 - 03:00,POULES,D,Turkey,Paraguay,0,1,Paraguay,TERMINE,REGULAR,{}
+20/06/2026 - 17:00,POULES,F,Netherlands,Sweden,5,1,Netherlands,TERMINE,REGULAR,{}
+20/06/2026 - 20:00,POULES,E,Germany,Ivory Coast,2,1,Germany,TERMINE,REGULAR,{}
+21/06/2026 - 00:00,POULES,E,Ecuador,Curaçao,0,0,Nul,TERMINE,REGULAR,{}
+21/06/2026 - 04:00,POULES,F,Tunisia,Japan,0,4,Japan,TERMINE,REGULAR,{}
+21/06/2026 - 16:00,POULES,H,Spain,Saudi Arabia,4,0,Spain,TERMINE,REGULAR,{}
+21/06/2026 - 19:00,POULES,G,Belgium,Iran,0,0,Nul,TERMINE,REGULAR,{}
+21/06/2026 - 22:00,POULES,H,Uruguay,Cape Verde,2,2,Nul,TERMINE,REGULAR,{}
+22/06/2026 - 01:00,POULES,G,New Zealand,Egypt,1,3,Egypt,TERMINE,REGULAR,{}
+22/06/2026 - 17:00,POULES,J,Argentina,Austria,2,0,Argentina,TERMINE,REGULAR,{}
+22/06/2026 - 21:00,POULES,I,France,Iraq,3,0,France,TERMINE,REGULAR,{}
+23/06/2026 - 00:00,POULES,I,Norway,Senegal,3,2,Norway,TERMINE,REGULAR,{}
+23/06/2026 - 03:00,POULES,J,Jordan,Algeria,1,2,Algeria,TERMINE,REGULAR,{}
+23/06/2026 - 17:00,POULES,K,Portugal,Uzbekistan,5,0,Portugal,TERMINE,REGULAR,{}
+23/06/2026 - 20:00,POULES,L,England,Ghana,0,0,Nul,TERMINE,REGULAR,{}
+23/06/2026 - 23:00,POULES,L,Panama,Croatia,0,1,Croatia,TERMINE,REGULAR,{}
+24/06/2026 - 02:00,POULES,K,Colombia,Congo DR,1,0,Colombia,TERMINE,REGULAR,{}
+24/06/2026 - 19:00,POULES,B,Bosnia,Qatar,3,1,Bosnia-Herzegovina,TERMINE,REGULAR,{}
+24/06/2026 - 19:00,POULES,B,Switzerland,Canada,2,1,Switzerland,TERMINE,REGULAR,{}
+24/06/2026 - 22:00,POULES,C,Morocco,Haiti,4,2,Morocco,TERMINE,REGULAR,{}
+24/06/2026 - 22:00,POULES,C,Scotland,Brazil,0,3,Brazil,TERMINE,REGULAR,{}
+25/06/2026 - 01:00,POULES,A,South Africa,South Korea,1,0,South Africa,TERMINE,REGULAR,{}
+25/06/2026 - 01:00,POULES,A,Czechia,Mexico,0,3,Mexico,TERMINE,REGULAR,{}
+25/06/2026 - 20:00,POULES,E,Ecuador,Germany,2,1,Ecuador,TERMINE,REGULAR,{}
+25/06/2026 - 20:00,POULES,E,Curaçao,Ivory Coast,0,2,Ivory Coast,TERMINE,REGULAR,{}
+25/06/2026 - 23:00,POULES,F,Japan,Sweden,1,1,Nul,TERMINE,REGULAR,{}
+25/06/2026 - 23:00,POULES,F,Tunisia,Netherlands,1,3,Netherlands,TERMINE,REGULAR,{}
+26/06/2026 - 02:00,POULES,D,Paraguay,Australia,0,0,Nul,TERMINE,REGULAR,{}
+26/06/2026 - 02:00,POULES,D,Turkey,United States,3,2,Turkey,TERMINE,REGULAR,{}
+26/06/2026 - 19:00,POULES,I,Senegal,Iraq,5,0,Senegal,TERMINE,REGULAR,{}
+26/06/2026 - 19:00,POULES,I,Norway,France,1,4,France,TERMINE,REGULAR,{}
+27/06/2026 - 00:00,POULES,H,Cape Verde,Saudi Arabia,0,0,Nul,TERMINE,REGULAR,{}
+27/06/2026 - 00:00,POULES,H,Uruguay,Spain,0,1,Spain,TERMINE,REGULAR,{}
+27/06/2026 - 03:00,POULES,G,Egypt,Iran,1,1,Nul,TERMINE,REGULAR,{}
+27/06/2026 - 03:00,POULES,G,New Zealand,Belgium,1,5,Belgium,TERMINE,REGULAR,{}
+27/06/2026 - 21:00,POULES,L,Croatia,Ghana,2,1,Croatia,TERMINE,REGULAR,{}
+27/06/2026 - 21:00,POULES,L,Panama,England,0,2,England,TERMINE,REGULAR,{}
+27/06/2026 - 23:30,POULES,K,Congo DR,Uzbekistan,3,1,Congo DR,TERMINE,REGULAR,{}
+27/06/2026 - 23:30,POULES,K,Colombia,Portugal,0,0,Nul,TERMINE,REGULAR,{}
+28/06/2026 - 02:00,POULES,J,Algeria,Austria,3,3,Nul,TERMINE,REGULAR,{}
+28/06/2026 - 02:00,POULES,J,Jordan,Argentina,1,3,Argentina,TERMINE,REGULAR,{}
+28/06/2026 - 19:00,1/16,,South Africa,Canada,0,1,Canada,TERMINE,REGULAR,{}
+29/06/2026 - 17:00,1/16,,Brazil,Japan,2,1,Brazil,TERMINE,REGULAR,{}
+29/06/2026 - 20:30,1/16,,Germany,Paraguay,1,1,Nul,TERMINE,PENALTY_SHOOTOUT,"{'home': 3, 'away': 4}"
+30/06/2026 - 01:00,1/16,,Netherlands,Morocco,1,1,Nul,TERMINE,PENALTY_SHOOTOUT,"{'home': 2, 'away': 3}"
+30/06/2026 - 17:00,1/16,,Ivory Coast,Norway,1,2,Norway,TERMINE,REGULAR,{}
+30/06/2026 - 21:00,1/16,,France,Sweden,3,0,France,TERMINE,REGULAR,{}
+01/07/2026 - 02:00,1/16,,Mexico,Ecuador,2,0,Mexico,TERMINE,REGULAR,{}
+01/07/2026 - 16:00,1/16,,England,Congo DR,2,1,England,TERMINE,REGULAR,{}
+01/07/2026 - 20:00,1/16,,Belgium,Senegal,3,2,Belgium,TERMINE,EXTRA_TIME,{}
+02/07/2026 - 00:00,1/16,,United States,Bosnia,2,0,United States,TERMINE,REGULAR,{}
+02/07/2026 - 19:00,1/16,,Spain,Austria,3,0,Spain,TERMINE,REGULAR,{}
+02/07/2026 - 23:00,1/16,,Portugal,Croatia,2,1,Portugal,TERMINE,REGULAR,{}
+03/07/2026 - 03:00,1/16,,Switzerland,Algeria,2,0,Switzerland,TERMINE,REGULAR,{}
+03/07/2026 - 18:00,1/16,,Australia,Egypt,1,1,Nul,TERMINE,PENALTY_SHOOTOUT,"{'home': 2, 'away': 4}"
+03/07/2026 - 22:00,1/16,,Argentina,Cape Verde,3,2,Argentina,TERMINE,EXTRA_TIME,{}
+04/07/2026 - 01:30,1/16,,Colombia,Ghana,1,0,Colombia,TERMINE,REGULAR,{}
+04/07/2026 - 17:00,1/8,,Canada,Morocco,0,3,Morocco,TERMINE,REGULAR,{}
+04/07/2026 - 21:00,1/8,,Paraguay,France,0,1,France,TERMINE,REGULAR,{}
+05/07/2026 - 20:00,1/8,,Brazil,Norway,1,2,Norway,TERMINE,REGULAR,{}
+06/07/2026 - 01:00,1/8,,Mexico,England,2,3,England,TERMINE,REGULAR,{}
+06/07/2026 - 19:00,1/8,,Portugal,Spain,0,1,Spain,TERMINE,REGULAR,{}
+07/07/2026 - 00:00,1/8,,United States,Belgium,1,4,Belgium,TERMINE,REGULAR,{}
+07/07/2026 - 16:00,1/8,,Argentina,Egypt,3,2,Argentina,TERMINE,REGULAR,{}
+07/07/2026 - 20:00,1/8,,Switzerland,Colombia,0,0,Nul,TERMINE,PENALTY_SHOOTOUT,"{'home': 4, 'away': 3}"
+09/07/2026 - 20:00,1/4,,France,Morocco,2,0,France,TERMINE,REGULAR,{}
+10/07/2026 - 19:00,1/4,,Spain,Belgium,2,1,Spain,TERMINE,REGULAR,{}
+11/07/2026 - 21:00,1/4,,Norway,England,1,2,England,TERMINE,EXTRA_TIME,{}
+12/07/2026 - 01:00,1/4,,Argentina,Switzerland,3,1,Argentina,TERMINE,EXTRA_TIME,{}
+14/07/2026 - 19:00,1/2,,France,Spain,0,2,Spain,TERMINE,REGULAR,{}
+15/07/2026 - 19:00,1/2,,England,Argentina,1,2,Argentina,TERMINE,REGULAR,{}
+18/07/2026 - 21:00,TROISIEME_PLACE,,France,England,4,6,England,TERMINE,REGULAR,{}
+19/07/2026 - 19:00,FINAL,,Spain,Argentina,1,0,Spain,TERMINE,EXTRA_TIME,{}

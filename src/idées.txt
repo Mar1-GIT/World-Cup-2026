@@ -1,0 +1,4 @@
+faire moyenne de buts total : par équipe, par groupe
+par équipe : moyenne de buts marqués et encaissés séparé
+faire la moyenne des différences de buts
+faire graphe des équipes avec le + de points, le + de différence de buts et les deux confondus
